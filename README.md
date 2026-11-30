@@ -1,7 +1,7 @@
 # [ECCV 2026] PointLAM: Local Attentive Mamba for Efficient Point-based 3D Object Detection
 
 [![arXiv](https://img.shields.io/badge/arXiv-2609.21780-b31b1b.svg)](https://arxiv.org/abs/2609.21780)
-[![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://pointlam.github.io/)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://xuanmingshang.github.io/PointLAM/)
 
 **Xuanming Shang, Weijia Zhang, Chao Ma**
 
